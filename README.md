@@ -71,6 +71,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Difference-in-Differences](https://www.investopedia.com/terms/d/difference-in-differences.asp) – Econometric technique for causal policy analysis.
 - [Randomized Controlled Trials (RCTs)](https://www.povertyactionlab.org/methodology) – Experimental approach to policy evaluation.
 - [Cost-Effectiveness Analysis](https://www.cdc.gov/policy/analysis/cea.html) – Comparing policy outcomes relative to costs.
+- [Cotton](https://www.heycotton.app/for/policy-researchers) – Chrome extension for policy researchers that summarizes long reports with page references, compares bill versions, and drafts briefs with sources kept; it never sends or submits anything on its own.
 
 ## Economics & Social Policy
 
